@@ -1,8 +1,9 @@
+import BDayForm from "./BDayForm";
 const Authors = (props) => {
   if (!props.show) {
-    return null
+    return null;
   }
-  const authors = []
+  const authors = props.data;
 
   return (
     <div>
@@ -23,8 +24,9 @@ const Authors = (props) => {
           ))}
         </tbody>
       </table>
+      <BDayForm authors={authors} onSubmit={props.action} />
     </div>
-  )
-}
+  );
+};
 
-export default Authors
+export default Authors;
