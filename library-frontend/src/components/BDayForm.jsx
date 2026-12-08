@@ -22,6 +22,7 @@ const BDayForm = (props) => {
             value={name}
             onChange={({ target }) => setName(target.value)}
           >
+            <option value="">Select an author</option>
             {props.authors.map((author) => (
               <option key={author.id}>{author.name}</option>
             ))}
