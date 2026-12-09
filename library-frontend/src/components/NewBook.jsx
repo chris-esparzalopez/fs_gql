@@ -38,6 +38,7 @@ const NewBook = (props) => {
           <input
             value={title}
             name="title"
+            id="title"
             onChange={({ target }) => setTitle(target.value)}
           />
         </div>
@@ -46,6 +47,7 @@ const NewBook = (props) => {
           <input
             value={author}
             name="author"
+            id="author"
             onChange={({ target }) => setAuthor(target.value)}
           />
         </div>
@@ -54,6 +56,7 @@ const NewBook = (props) => {
           <input
             type="number"
             name="published"
+            id="published"
             value={published}
             onChange={({ target }) => setPublished(target.value)}
           />
@@ -63,6 +66,7 @@ const NewBook = (props) => {
           <input
             value={genre}
             name="genre"
+            id="genre"
             onChange={({ target }) => setGenre(target.value)}
           />
           <button onClick={addGenre} type="button">

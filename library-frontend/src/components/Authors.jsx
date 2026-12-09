@@ -24,7 +24,7 @@ const Authors = (props) => {
           ))}
         </tbody>
       </table>
-      <BDayForm authors={authors} onSubmit={props.action} />
+      {props.token && <BDayForm authors={authors} onSubmit={props.action} />}
     </div>
   );
 };

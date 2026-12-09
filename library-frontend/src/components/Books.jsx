@@ -3,12 +3,18 @@ const Books = (props) => {
     return null;
   }
 
-  const books = props.data;
+  const books = props.data.books;
+  const genres = props.data.genres;
 
   return (
     <div>
-      <h2>books</h2>
-
+      <h2>{props.onFilter ? "books" : "recommendations"}</h2>
+      {props.data.selected && (
+        <p>
+          {props.onFilter ? "in genre " : "books in your favorite genre "}
+          <b>{props.data.selected}</b>
+        </p>
+      )}
       <table>
         <tbody>
           <tr>
@@ -25,6 +31,16 @@ const Books = (props) => {
           ))}
         </tbody>
       </table>
+      {genres && (
+        <div>
+          {genres.map((genre) => (
+            <button key={genre} onClick={() => props.onFilter(genre)}>
+              {genre}
+            </button>
+          ))}
+          <button onClick={() => props.onFilter("")}>All genres</button>
+        </div>
+      )}
     </div>
   );
 };

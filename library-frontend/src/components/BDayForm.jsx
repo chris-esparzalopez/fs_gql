@@ -19,6 +19,7 @@ const BDayForm = (props) => {
           <label htmlFor="name">name</label>
           <select
             name="name"
+            id="name"
             value={name}
             onChange={({ target }) => setName(target.value)}
           >
@@ -32,6 +33,7 @@ const BDayForm = (props) => {
           <label htmlFor="born">born</label>
           <input
             name="born"
+            id="born"
             value={born}
             type="number"
             onChange={({ target }) => setBorn(target.value)}
